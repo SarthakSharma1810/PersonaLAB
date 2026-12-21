@@ -1,4 +1,4 @@
-# Virtual User Simulation Platform
+# PersonaLAB
 
 A small Generative AI application that creates synthetic consumer personas and uses an LLM to simulate how they might respond to a product and its features.
 
@@ -40,7 +40,7 @@ A small Generative AI application that creates synthetic consumer personas and u
 
 ```bash
 git clone <your-github-repository-url>
-cd virtual-user-simulation
+cd PersonaLAB
 ```
 
 ### 2. Create and activate a virtual environment (recommended)
